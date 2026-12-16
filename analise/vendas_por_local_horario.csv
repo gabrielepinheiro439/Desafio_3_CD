@@ -1,0 +1,17 @@
+﻿setor,faixa_horaria,faturamento,qtd_vendas,transacoes_recusadas,intervalos_com_estoque_zerado,caixas_abertos_media,registros,local
+Bar Central,16h-18h,5665.44,276.0,10,0,4.0,8,Bar Central
+Bar Central,18h-20h,9354.76,447.0,9,0,2.25,8,Bar Central
+Bar Central,20h-22h,17282.04,936.0,37,1,3.75,8,Bar Central
+Bar Central,22h-00h,11424.12,543.0,15,6,3.75,8,Bar Central
+Bar Lagoa,16h-18h,3823.9,217.0,15,0,4.0,8,Bar Lagoa
+Bar Lagoa,18h-20h,7702.49,420.0,2,0,3.625,8,Bar Lagoa
+Bar Lagoa,20h-22h,14775.85,812.0,30,2,3.75,8,Bar Lagoa
+Bar Lagoa,22h-00h,12746.16,697.0,18,0,4.0,8,Bar Lagoa
+Bar Palco Principal,16h-18h,5629.4,250.0,6,0,4.0,8,Bar Palco Principal
+Bar Palco Principal,18h-20h,10026.710000000001,441.0,9,0,3.75,8,Bar Palco Principal
+Bar Palco Principal,20h-22h,16727.56,826.0,51,1,3.5,8,Bar Palco Principal
+Bar Palco Principal,22h-00h,13379.39,582.0,43,4,4.0,8,Bar Palco Principal
+Praça de Alimentação,16h-18h,14349.04,336.0,15,0,6.0,8,Praça de Alimentação
+Praça de Alimentação,18h-20h,33803.26,825.0,9,0,6.0,8,Praça de Alimentação
+Praça de Alimentação,20h-22h,27538.66,658.0,58,8,5.0,8,Praça de Alimentação
+Praça de Alimentação,22h-00h,21764.69,506.0,12,8,6.0,8,Praça de Alimentação

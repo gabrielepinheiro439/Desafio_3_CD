@@ -1,0 +1,129 @@
+﻿data,setor,horario,faixa_horaria,caixas_abertos,qtd_vendas,valor_vendido,transacoes_recusadas,estoque_zerado,setor_original,valor_vendido_num,estoque_zerado_bool,data_dt,hora_num
+14/11/2026,Bar Central,16:00,16h-18h,4,38.0,"R$ 710,78",3,Não,Bar Central,710.78,False,2026-11-14,16
+14/11/2026,Bar Central,16:30,16h-18h,4,40.0,"R$ 753,31",0,Não,Bar Central,753.31,False,2026-11-14,16
+14/11/2026,Bar Central,17:00,16h-18h,4,34.0,"R$ 597,87",1,Não,Bar Central,597.87,False,2026-11-14,17
+14/11/2026,Bar Central,17:30,16h-18h,4,43.0,"R$ 791,45",1,Não,Bar Central,791.45,False,2026-11-14,17
+14/11/2026,Bar Central,18:00,18h-20h,2,52.0,"R$ 959,01",1,Não,Bar Central,959.01,False,2026-11-14,18
+14/11/2026,Bar Central,18:30,18h-20h,2,,"R$ 1.239,64",1,Não,Bar Central,1239.64,False,2026-11-14,18
+14/11/2026,Bar Central,19:00,18h-20h,2,73.0,"R$ 1.311,94",2,Não,Bar Central,1311.94,False,2026-11-14,19
+14/11/2026,Bar Central,19:30,18h-20h,2,66.0,"R$ 1.219,85",1,Não,Bar Central,1219.85,False,2026-11-14,19
+14/11/2026,Bar Central,20:00,20h-22h,2,47.0,"R$ 890,55",17,Não,Bar Central,890.55,False,2026-11-14,20
+14/11/2026,Bar Central,20:30,20h-22h,4,141.0,"R$ 2.745,06",1,Não,Bar Central,2745.06,False,2026-11-14,20
+14/11/2026,Bar Central,21:00,20h-22h,4,133.0,"R$ 2.452,17",3,Não,Bar Central,2452.17,False,2026-11-14,21
+14/11/2026,Bar Central,21:30,20h-22h,4,114.0,"R$ 2.106,26",3,Sim,Bar Central,2106.26,True,2026-11-14,21
+14/11/2026,Bar Central,22:00,22h-00h,4,139.0,"R$ 2.545,66",0,Não,Bar Central,2545.66,False,2026-11-14,22
+14/11/2026,Bar Central,22:30,22h-00h,4,,"R$ 1.644,90",1,Sim,Bar Central,1644.9,True,2026-11-14,22
+14/11/2026,Bar Central,23:00,22h-00h,4,84.0,"R$ 1.479,69",0,Sim,Bar Central,1479.69,True,2026-11-14,23
+14/11/2026,Bar Central,23:30,22h-00h,4,61.0,"R$ 1.055,68",0,Sim,Bar Central,1055.68,True,2026-11-14,23
+14/11/2026,Bar Lagoa,16:00,16h-18h,4,28.0,"R$ 484,20",1,Não,Bar Lagoa,484.2,False,2026-11-14,16
+14/11/2026,Bar Lagoa,16:30,16h-18h,4,28.0,"R$ 477,99",4,Não,Bar Lagoa,477.99,False,2026-11-14,16
+14/11/2026,Bar Lagoa,17:00,16h-18h,4,25.0,"R$ 456,69",1,Não,Bar Lagoa,456.69,False,2026-11-14,17
+14/11/2026,Bar Lagoa,17:30,16h-18h,4,31.0,"R$ 578,66",2,Não,Bar Lagoa,578.66,False,2026-11-14,17
+14/11/2026,Bar Lagoa,18:00,18h-20h,4,37.0,"R$ 648,00",1,Não,Bar Lagoa,648.0,False,2026-11-14,18
+14/11/2026,Bar Lagoa,18:30,18h-20h,4,48.0,"R$ 813,76",0,Não,Bar Lagoa,813.76,False,2026-11-14,18
+14/11/2026,Bar Lagoa,19:00,18h-20h,4,47.0,"R$ 887,40",0,Não,Bar Lagoa,887.4,False,2026-11-14,19
+14/11/2026,Bar Lagoa,19:30,18h-20h,3,81.0,"R$ 1.454,79",0,Não,Bar Lagoa,1454.79,False,2026-11-14,19
+14/11/2026,Bar Lagoa,20:00,20h-22h,4,102.0,"R$ 1.900,70",4,Não,Bar Lagoa,1900.7,False,2026-11-14,20
+14/11/2026,Bar Lagoa,20:30,20h-22h,4,110.0,"R$ 1.838,21",0,Não,Bar Lagoa,1838.21,False,2026-11-14,20
+14/11/2026,Bar Lagoa,21:00,20h-22h,4,80.0,"R$ 1.562,82",13,Não,Bar Lagoa,1562.82,False,2026-11-14,21
+14/11/2026,Bar Lagoa,21:30,20h-22h,4,142.0,"R$ 2.384,34",0,Não,Bar Lagoa,2384.34,False,2026-11-14,21
+14/11/2026,Bar Lagoa,22:00,22h-00h,4,77.0,"R$ 1.351,58",14,Não,Bar Lagoa,1351.58,False,2026-11-14,22
+14/11/2026,Bar Lagoa,22:30,22h-00h,4,125.0,"R$ 2.277,30",0,Não,Bar Lagoa,2277.3,False,2026-11-14,22
+14/11/2026,Bar Lagoa,23:00,22h-00h,4,84.0,"R$ 1.548,73",0,Não,Bar Lagoa,1548.73,False,2026-11-14,23
+14/11/2026,Bar Lagoa,23:30,22h-00h,4,51.0,"R$ 918,69",1,Não,Bar Lagoa,918.69,False,2026-11-14,23
+14/11/2026,Bar Palco Principal,16:00,16h-18h,4,34.0,"R$ 713,87",3,Não,Bar Palco Principal,713.87,False,2026-11-14,16
+14/11/2026,Bar Palco Principal,16:30,16h-18h,4,37.0,"R$ 683,88",0,Não,Bar Principal,683.88,False,2026-11-14,16
+14/11/2026,Bar Palco Principal,17:00,16h-18h,4,36.0,"R$ 738,72",0,NÃO,Bar Palco Principal,738.72,False,2026-11-14,17
+14/11/2026,Bar Palco Principal,17:30,16h-18h,4,39.0,"R$ 771,43",0,Não,Bar Palco Principal,771.43,False,2026-11-14,17
+14/11/2026,Bar Palco Principal,18:00,18h-20h,4,45.0,"R$ 845,23",1,Não,Bar Palco Principal,845.23,False,2026-11-14,18
+14/11/2026,Bar Palco Principal,18:30,18h-20h,4,50.0,"R$ 952,05",2,Não,Bar Palco Principal,952.05,False,2026-11-14,18
+14/11/2026,Bar Palco Principal,19:00,18h-20h,4,76.0,"R$ 1.476,47",0,Não,Bar Palco Principal,1476.47,False,2026-11-14,19
+14/11/2026,Bar Palco Principal,19:30,18h-20h,4,96.0,"R$ 1.874,31",0,Não,Bar Palco Principal,1874.31,False,2026-11-14,19
+14/11/2026,Bar Palco Principal,20:00,20h-22h,2,72.0,"R$ 1.497,78",2,Não,Bar Palco Principal,1497.78,False,2026-11-14,20
+14/11/2026,Bar Palco Principal,20:30,20h-22h,2,69.0,"R$ 1.436,65",0,Não,Bar Palco Principal,1436.65,False,2026-11-14,20
+14/11/2026,Bar Palco Principal,21:00,20h-22h,4,141.0,"R$ 2.909,88",1,Não,Bar Palco Principal,2909.88,False,2026-11-14,21
+14/11/2026,Bar Palco Principal,21:30,20h-22h,4,130.0,"R$ 2.562,18",10,NÃO,Bar Palco Principal,2562.18,False,2026-11-14,21
+14/11/2026,Bar Palco Principal,22:00,22h-00h,4,107.0,"R$ 2.162,34",1,Sim,Bar Palco Principal,2162.34,True,2026-11-14,22
+14/11/2026,Bar Palco Principal,22:30,22h-00h,4,113.0,"R$ 2.204,72",1,Sim,Bar Palco Principal,2204.72,True,2026-11-14,22
+14/11/2026,Bar Palco Principal,23:00,22h-00h,4,,"R$ 1.697,19",0,Sim,Bar Palco Principal,1697.19,True,2026-11-14,23
+14/11/2026,Bar Palco Principal,23:30,22h-00h,4,56.0,"R$ 1.138,12",0,Sim,Bar Palco Principal,1138.12,True,2026-11-14,23
+14/11/2026,Praça de Alimentação,16:00,16h-18h,6,41.0,"R$ 1.771,42",4,Não,Praca de Alimentacao,1771.42,False,2026-11-14,16
+14/11/2026,Praça de Alimentação,16:30,16h-18h,6,39.0,"R$ 1.660,09",2,Não,Praça de Alimentação,1660.09,False,2026-11-14,16
+14/11/2026,Praça de Alimentação,17:00,16h-18h,6,43.0,"R$ 1.823,79",4,Não,Praça de Alimentação,1823.79,False,2026-11-14,17
+14/11/2026,Praça de Alimentação,17:30,16h-18h,6,43.0,"R$ 1.778,16",1,Não,Praça de Alimentação,1778.16,False,2026-11-14,17
+14/11/2026,Praça de Alimentação,18:00,18h-20h,6,66.0,"R$ 2.687,83",0,Não,Praça de Alimentação,2687.83,False,2026-11-14,18
+14/11/2026,Praça de Alimentação,18:30,18h-20h,6,83.0,"R$ 3.444,04",1,Não,Praça de Alimentação,3444.04,False,2026-11-14,18
+14/11/2026,Praça de Alimentação,19:00,18h-20h,6,110.0,"R$ 4.465,95",2,Não,Praça de Alimentação,4465.95,False,2026-11-14,19
+14/11/2026,Praça de Alimentação,19:30,18h-20h,6,154.0,"R$ 6.164,03",1,Não,Praça de Alimentação,6164.03,False,2026-11-14,19
+14/11/2026,Praça de Alimentação,20:00,20h-22h,6,106.0,"R$ 4.413,97",3,Sim,Praca de Alimentacao,4413.97,True,2026-11-14,20
+14/11/2026,Praça de Alimentação,20:30,20h-22h,4,88.0,"R$ 3.402,80",1,Sim,Praça de Alimentação,3402.8,True,2026-11-14,20
+14/11/2026,Praça de Alimentação,21:00,20h-22h,4,19.0,"R$ 788,56",26,Sim,Praça de Alimentação,788.56,True,2026-11-14,21
+14/11/2026,Praça de Alimentação,21:30,20h-22h,4,95.0,"R$ 4.105,90",1,Sim,Praça de Alimentação,4105.9,True,2026-11-14,21
+14/11/2026,Praça de Alimentação,22:00,22h-00h,6,96.0,"R$ 4.201,99",1,Sim,Praça de Alimentação,4201.99,True,2026-11-14,22
+14/11/2026,Praça de Alimentação,22:30,22h-00h,6,78.0,"R$ 3.316,32",1,Sim,Praça de Alimentação,3316.32,True,2026-11-14,22
+14/11/2026,Praça de Alimentação,23:00,22h-00h,6,49.0,"R$ 2.076,19",1,Sim,Praça de Alimentação,2076.19,True,2026-11-14,23
+14/11/2026,Praça de Alimentação,23:30,22h-00h,6,41.0,"R$ 1.851,57",5,Sim,Praça de Alimentação,1851.57,True,2026-11-14,23
+15/11/2026,Bar Central,16:00,16h-18h,4,39.0,"R$ 717,22",2,Não,Bar Central,717.22,False,2026-11-15,16
+15/11/2026,Bar Central,16:30,16h-18h,4,,"R$ 590,01",0,Não,Bar Central,590.01,False,2026-11-15,16
+15/11/2026,Bar Central,17:00,16h-18h,4,40.0,"R$ 744,93",0,Não,Bar Central,744.93,False,2026-11-15,17
+15/11/2026,Bar Central,17:30,16h-18h,4,42.0,"R$ 759,87",3,Não,Bar Central,759.87,False,2026-11-15,17
+15/11/2026,Bar Central,18:00,18h-20h,4,48.0,"R$ 913,16",1,NÃO,Bar Central,913.16,False,2026-11-15,18
+15/11/2026,Bar Central,18:30,18h-20h,2,58.0,"R$ 995,78",2,Não,Bar Central,995.78,False,2026-11-15,18
+15/11/2026,Bar Central,19:00,18h-20h,2,73.0,"R$ 1.393,21",1,Não,Bar Central,1393.21,False,2026-11-15,19
+15/11/2026,Bar Central,19:30,18h-20h,2,77.0,"R$ 1.322,17",0,Não,Bar Central,1322.17,False,2026-11-15,19
+15/11/2026,Bar Central,20:00,20h-22h,4,130.0,"R$ 2.446,86",1,Não,Bar Central,2446.86,False,2026-11-15,20
+15/11/2026,Bar Central,20:30,20h-22h,4,87.0,"R$ 1.618,98",12,Não,Bar Central,1618.98,False,2026-11-15,20
+15/11/2026,Bar Central,21:00,20h-22h,4,144.0,"R$ 2.652,50",0,Não,Bar Central,2652.5,False,2026-11-15,21
+15/11/2026,Bar Central,21:30,20h-22h,4,140.0,"R$ 2.369,66",0,Não,Bar Central,2369.66,False,2026-11-15,21
+15/11/2026,Bar Central,22:00,22h-00h,2,55.0,"R$ 957,68",0,SIM,Bar Central,957.68,True,2026-11-15,22
+15/11/2026,Bar Central,22:30,22h-00h,4,81.0,"R$ 1.564,45",12,Não,bar central,1564.45,False,2026-11-15,22
+15/11/2026,Bar Central,23:00,22h-00h,4,73.0,"R$ 1.280,24",0,Sim,bar central,1280.24,True,2026-11-15,23
+15/11/2026,Bar Central,23:30,22h-00h,4,50.0,"R$ 895,82",2,Sim,Bar Central,895.82,True,2026-11-15,23
+15/11/2026,Bar Lagoa,16:00,16h-18h,4,25.0,"R$ 446,70",0,Não,Bar Lagoa,446.7,False,2026-11-15,16
+15/11/2026,Bar Lagoa,16:30,16h-18h,4,25.0,"R$ 447,47",2,Não,Bar Lagoa,447.47,False,2026-11-15,16
+15/11/2026,Bar Lagoa,17:00,16h-18h,4,24.0,"R$ 404,75",4,Não,Bar Lagoa,404.75,False,2026-11-15,17
+15/11/2026,Bar Lagoa,17:30,16h-18h,4,31.0,"R$ 527,44",1,Não,Bar Lagoa,527.44,False,2026-11-15,17
+15/11/2026,Bar Lagoa,18:00,18h-20h,4,35.0,"R$ 593,28",0,Não,Bar Lagoa,593.28,False,2026-11-15,18
+15/11/2026,Bar Lagoa,18:30,18h-20h,4,46.0,"R$ 889,76",0,Não,Bar Lagoa,889.76,False,2026-11-15,18
+15/11/2026,Bar Lagoa,19:00,18h-20h,4,55.0,"R$ 1.049,54",0,Não,Bar Lagoa,1049.54,False,2026-11-15,19
+15/11/2026,Bar Lagoa,19:30,18h-20h,2,71.0,"R$ 1.365,96",1,Não,Bar Lagoa,1365.96,False,2026-11-15,19
+15/11/2026,Bar Lagoa,20:00,20h-22h,2,67.0,"R$ 1.226,21",2,Não,Bar Lagoa,1226.21,False,2026-11-15,20
+15/11/2026,Bar Lagoa,20:30,20h-22h,4,109.0,"R$ 2.085,61",1,Não,Bar Lagoa,2085.61,False,2026-11-15,20
+15/11/2026,Bar Lagoa,21:00,20h-22h,4,110.0,"R$ 2.064,43",1,Sim,Bar Lagoa,2064.43,True,2026-11-15,21
+15/11/2026,Bar Lagoa,21:30,20h-22h,4,92.0,"R$ 1.713,53",9,Sim,Bar Lagoa,1713.53,True,2026-11-15,21
+15/11/2026,Bar Lagoa,22:00,22h-00h,4,118.0,"R$ 2.170,66",0,Não,Bar Lagoa,2170.66,False,2026-11-15,22
+15/11/2026,Bar Lagoa,22:30,22h-00h,4,102.0,"R$ 1.905,22",1,Não,Bar Lagoa,1905.22,False,2026-11-15,22
+15/11/2026,Bar Lagoa,23:00,22h-00h,4,83.0,"R$ 1.532,59",1,Não,Bar Lagoa,1532.59,False,2026-11-15,23
+15/11/2026,Bar Lagoa,23:30,22h-00h,4,57.0,"R$ 1.041,39",1,Não,Bar Lagoa,1041.39,False,2026-11-15,23
+15/11/2026,Bar Palco Principal,16:00,16h-18h,4,,"R$ 637,14",1,Não,Bar Palco Principal,637.14,False,2026-11-15,16
+15/11/2026,Bar Palco Principal,16:30,16h-18h,4,34.0,"R$ 629,38",1,Não,Bar Palco Principal,629.38,False,2026-11-15,16
+15/11/2026,Bar Palco Principal,17:00,16h-18h,4,33.0,"R$ 675,00",1,Não,Bar Palco Principal,675.0,False,2026-11-15,17
+15/11/2026,Bar Palco Principal,17:30,16h-18h,4,37.0,"R$ 779,98",0,Não,Bar Palco Principal,779.98,False,2026-11-15,17
+15/11/2026,Bar Palco Principal,18:00,18h-20h,4,44.0,"R$ 833,70",2,Não,Bar Palco Principal,833.7,False,2026-11-15,18
+15/11/2026,Bar Palco Principal,18:30,18h-20h,4,53.0,"R$ 1.083,38",1,Não,Bar Palco Principal,1083.38,False,2026-11-15,18
+15/11/2026,Bar Palco Principal,19:00,18h-20h,4,77.0,"R$ 1.575,43",0,Não,Bar Palco Principal,1575.43,False,2026-11-15,19
+15/11/2026,Bar Palco Principal,19:30,18h-20h,2,,"R$ 1.386,14",3,Não,Bar Palco Principal,1386.14,False,2026-11-15,19
+15/11/2026,Bar Palco Principal,20:00,20h-22h,4,109.0,"R$ 2.149,33",2,Não,Bar Palco Principal,2149.33,False,2026-11-15,20
+15/11/2026,Bar Palco Principal,20:30,20h-22h,4,44.0,"R$ 895,01",32,Sim,Bar Palco Principal,895.01,True,2026-11-15,20
+15/11/2026,Bar Palco Principal,21:00,20h-22h,4,138.0,"R$ 2.764,32",2,Não,Bar Principal,2764.32,False,2026-11-15,21
+15/11/2026,Bar Palco Principal,21:30,20h-22h,4,123.0,"R$ 2.512,41",2,Não,Bar Palco Principal,2512.41,False,2026-11-15,21
+15/11/2026,Bar Palco Principal,22:00,22h-00h,4,69.0,"R$ 1.407,00",20,NÃO,Bar Palco Principal,1407.0,False,2026-11-15,22
+15/11/2026,Bar Palco Principal,22:30,22h-00h,4,59.0,"R$ 1.120,05",18,Não,Bar Palco Principal,1120.05,False,2026-11-15,22
+15/11/2026,Bar Palco Principal,23:00,22h-00h,4,112.0,"R$ 2.298,65",2,Não,Bar Palco Principal,2298.65,False,2026-11-15,23
+15/11/2026,Bar Palco Principal,23:30,22h-00h,4,66.0,"R$ 1.351,32",1,Não,Bar Palco Principal,1351.32,False,2026-11-15,23
+15/11/2026,Praça de Alimentação,16:00,16h-18h,6,40.0,"R$ 1.839,93",1,Não,Praça de Alimentação,1839.93,False,2026-11-15,16
+15/11/2026,Praça de Alimentação,16:30,16h-18h,6,42.0,"R$ 1.647,82",1,Não,Praça de Alimentação,1647.82,False,2026-11-15,16
+15/11/2026,Praça de Alimentação,17:00,16h-18h,6,43.0,"R$ 1.821,70",1,Não,Praca de Alimentacao,1821.7,False,2026-11-15,17
+15/11/2026,Praça de Alimentação,17:30,16h-18h,6,45.0,"R$ 2.006,13",1,Não,Praca de Alimentacao,2006.13,False,2026-11-15,17
+15/11/2026,Praça de Alimentação,18:00,18h-20h,6,62.0,"R$ 2.502,49",0,Não,Praça de Alimentação,2502.49,False,2026-11-15,18
+15/11/2026,Praça de Alimentação,18:30,18h-20h,6,89.0,"R$ 3.776,92",2,Não,Praça de Alimentação,3776.92,False,2026-11-15,18
+15/11/2026,Praça de Alimentação,19:00,18h-20h,6,109.0,"R$ 4.638,53",3,Não,Praça de Alimentação,4638.53,False,2026-11-15,19
+15/11/2026,Praça de Alimentação,19:30,18h-20h,6,152.0,"R$ 6.123,47",0,Não,Praça de Alimentação,6123.47,False,2026-11-15,19
+15/11/2026,Praça de Alimentação,20:00,20h-22h,4,83.0,"R$ 3.436,99",0,Sim,Praça de Alimentação,3436.99,True,2026-11-15,20
+15/11/2026,Praça de Alimentação,20:30,20h-22h,6,115.0,"R$ 4.781,96",1,Sim,Praça de Alimentação,4781.96,True,2026-11-15,20
+15/11/2026,Praça de Alimentação,21:00,20h-22h,6,31.0,"R$ 1.275,86",25,Sim,Praça de Alimentação,1275.86,True,2026-11-15,21
+15/11/2026,Praça de Alimentação,21:30,20h-22h,6,121.0,"R$ 5.332,62",1,SIM,Praça de Alimentação,5332.62,True,2026-11-15,21
+15/11/2026,Praça de Alimentação,22:00,22h-00h,6,79.0,"R$ 3.587,05",1,Sim,Praça de Alimentação,3587.05,True,2026-11-15,22
+15/11/2026,Praça de Alimentação,22:30,22h-00h,6,66.0,"R$ 2.803,47",0,Sim,Praça de Alimentação,2803.47,True,2026-11-15,22
+15/11/2026,Praça de Alimentação,23:00,22h-00h,6,61.0,"R$ 2.556,74",0,Sim,Praça de Alimentação,2556.74,True,2026-11-15,23
+15/11/2026,Praça de Alimentação,23:30,22h-00h,6,36.0,"R$ 1.371,36",3,Sim,Praça de Alimentação,1371.36,True,2026-11-15,23

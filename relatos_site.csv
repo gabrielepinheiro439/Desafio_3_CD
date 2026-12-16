@@ -1,0 +1,50 @@
+﻿id_relato,autor,data_hora,estrelas,local,tag,comentario,data,hora,faixa_horaria
+001,Ana Clara M.,14/11/2026 às 19:40,2,Bar Central,Fila,Mais de 40 minutos na fila; desistiu da compra e perdeu o começo do show principal.,14/11/2026,19:40,18h-20h
+002,Rafael S.,14/11/2026 às 20:15,2,Praça de Alimentação,Estoque,Às 20h já não havia arroz de cuxá nem torta de camarão; restou batata frita.,14/11/2026,20:15,20h-22h
+003,Juliana P.,14/11/2026 às 21:05,1,Bar Lagoa,Pagamento,A maquininha não passava cartão; sistema apresentava falhas e foi embora sem comprar.,14/11/2026,21:05,20h-22h
+004,Marcos V.,14/11/2026 às 18:30,5,Palco Reggae,Elogio,Som impecável no palco de reggae.,14/11/2026,18:30,18h-20h
+005,Larissa F.,14/11/2026 às 21:30,2,Bar Central,Estoque,Guaraná Jesus acabou antes das 22h.,14/11/2026,21:30,20h-22h
+006,Pedro H.,14/11/2026 às 20:50,2,Praça de Alimentação,Fila,Fila do caixa dava volta; pessoas desistiam sem comprar.,14/11/2026,20:50,20h-22h
+007,Camila R.,14/11/2026 às 22:10,1,Bar Lagoa,Pagamento,Pix não confirmava após várias tentativas.,14/11/2026,22:10,22h-00h
+008,Thiago L.,14/11/2026 às 19:10,3,Bar Central,Fila,Só havia dois caixas abertos e a fila andava devagar.,14/11/2026,19:10,18h-20h
+009,Beatriz C.,14/11/2026 às 23:00,2,Praça de Alimentação,Estoque,Quase todas as barracas estavam com cardápio reduzido.,14/11/2026,23:00,22h-00h
+010,Lucas A.,14/11/2026 às 21:45,1,Bar Palco Principal,Pagamento,Cobrança duplicada no cartão.,14/11/2026,21:45,20h-22h
+011,Fernanda O.,14/11/2026 às 17:20,5,Entrada,Elogio,Entrada rápida e organizada.,14/11/2026,17:20,16h-18h
+012,Gabriel N.,14/11/2026 às 20:30,2,Bar Palco Principal,Fila,Desistiu da cerveja porque a fila não andava e o show ia começar.,14/11/2026,20:30,20h-22h
+013,Isabela T.,14/11/2026 às 22:40,2,Bar Central,Estoque,Faltou gelo e as bebidas estavam quentes.,14/11/2026,22:40,22h-00h
+014,Diego M.,14/11/2026 às 21:15,1,Praça de Alimentação,Pagamento,Sistema das fichas ficou fora do ar por cerca de 30 minutos.,14/11/2026,21:15,20h-22h
+015,Patrícia G.,14/11/2026 às 19:55,3,Bar Lagoa,Fila,Fila grande; esperou cerca de 25 minutos.,14/11/2026,19:55,18h-20h
+016,Bruno K.,14/11/2026 às 18:00,5,Palco Bumba,Elogio,Apresentação de bumba-meu-boi emocionante.,14/11/2026,18:00,18h-20h
+017,Aline D.,14/11/2026 às 22:20,2,Bar Palco Principal,Estoque,Acabaram os ingredientes para caipirinha de cajá e limão.,14/11/2026,22:20,22h-00h
+018,Rodrigo E.,14/11/2026 às 20:05,2,Bar Central,Pagamento,Pulseira cashless não lia corretamente e travava a fila.,14/11/2026,20:05,20h-22h
+019,Mariana B.,14/11/2026 às 21:50,1,Praça de Alimentação,Fila,Uma hora na fila para comprar; havia outra fila para retirada.,14/11/2026,21:50,20h-22h
+020,Vinícius J.,14/11/2026 às 23:30,3,Bar Lagoa,Outro,Faltou sinalização dos bares.,14/11/2026,23:30,22h-00h
+021,Letícia Q.,15/11/2026 às 19:30,2,Bar Central,Fila,No segundo dia a fila continuou enorme.,15/11/2026,19:30,18h-20h
+022,Eduardo W.,15/11/2026 às 20:40,1,Bar Palco Principal,Pagamento,Internet das maquininhas caiu durante o show principal.,15/11/2026,20:40,20h-22h
+023,Sabrina Y.,15/11/2026 às 21:10,2,Praça de Alimentação,Estoque,Acabaram peixe frito e caranguejo antes das 21h.,15/11/2026,21:10,20h-22h
+024,Felipe Z.,15/11/2026 às 18:45,5,Palco Reggae,Elogio,Line-up incrível e experiência positiva.,15/11/2026,18:45,18h-20h
+025,Natália U.,15/11/2026 às 22:00,2,Bar Central,Estoque,"Havia cerveja, mas faltavam copos.",15/11/2026,22:00,22h-00h
+026,Henrique I.,15/11/2026 às 20:20,2,Bar Lagoa,Fila,Várias pessoas saíram da fila sem comprar.,15/11/2026,20:20,20h-22h
+027,Carolina X.,15/11/2026 às 21:35,1,Praça de Alimentação,Pagamento,Saldo recarregado na pulseira não foi atualizado.,15/11/2026,21:35,20h-22h
+028,Gustavo R.,15/11/2026 às 19:00,3,Bar Palco Principal,Fila,Movimento aumentou rapidamente e faltou planejamento para o pico.,15/11/2026,19:00,18h-20h
+029,Priscila S.,15/11/2026 às 22:50,2,Bar Central,Pagamento,Débito e Pix não funcionavam em parte dos caixas.,15/11/2026,22:50,22h-00h
+030,André F.,15/11/2026 às 17:40,4,Área Kids,Elogio,Área de descanso com redes e sombra foi bem avaliada.,15/11/2026,17:40,16h-18h
+031,Renata L.,15/11/2026 às 21:20,1,Bar Lagoa,Estoque,Água mineral esgotada no bar.,15/11/2026,21:20,20h-22h
+032,Matheus P.,15/11/2026 às 20:00,2,Praça de Alimentação,Fila,Fila de 50 minutos levou à desistência da compra.,15/11/2026,20:00,20h-22h
+033,Daniela H.,15/11/2026 às 22:30,1,Bar Palco Principal,Pagamento,Pagamento por aproximação falhou repetidamente.,15/11/2026,22:30,22h-00h
+034,Igor C.,15/11/2026 às 23:15,2,Bar Central,Estoque,Perto do final só havia refrigerante; cerveja e drinks esgotaram.,15/11/2026,23:15,22h-00h
+035,Vanessa M.,15/11/2026 às 19:45,2,Bar Lagoa,Fila,Fila única para comprar e retirar aumentou a espera.,15/11/2026,19:45,18h-20h
+036,Leonardo B.,15/11/2026 às 18:20,5,Palco Principal,Elogio,Elogio à estrutura dos palcos e ao show de abertura.,15/11/2026,18:20,18h-20h
+037,Tatiane A.,15/11/2026 às 21:00,1,Praça de Alimentação,Pagamento,Sistema caiu quando chegou ao caixa e desistiu da compra.,15/11/2026,21:00,20h-22h
+038,Caio G.,15/11/2026 às 20:35,2,Bar Palco Principal,Estoque,Drinks com tiquira anunciados não estavam disponíveis.,15/11/2026,20:35,20h-22h
+039,Elaine V.,15/11/2026 às 22:15,2,Bar Central,Fila,Atendentes sem treinamento aparente; fila não avançava.,15/11/2026,22:15,22h-00h
+040,Otávio N.,15/11/2026 às 23:40,3,Saída,Outro,Faltou transporte por aplicativo organizado na área externa.,15/11/2026,23:40,22h-00h
+041,Bianca E.,15/11/2026 às 21:40,2,Bar Lagoa,Pagamento,"Pix debitado, mas o caixa não confirmou e não entregou a bebida.",15/11/2026,21:40,20h-22h
+042,Samuel O.,15/11/2026 às 20:10,2,Praça de Alimentação,Estoque,Barracas fecharam mais cedo por falta de produto.,15/11/2026,20:10,20h-22h
+043,Jéssica T.,15/11/2026 às 19:20,3,Bar Central,Fila,Comprou cedo para evitar fila; percebeu dificuldade de quem deixou para depois.,15/11/2026,19:20,18h-20h
+044,Wesley D.,15/11/2026 às 22:05,1,Bar Palco Principal,Pagamento,Terminal de recarga da pulseira estava desligado.,15/11/2026,22:05,22h-00h
+045,Raquel I.,15/11/2026 às 18:10,4,Palco Bumba,Elogio,Elogio à música e cultura local.,15/11/2026,18:10,18h-20h
+046,Luana C.,14/11/2026 às 20:25,2,Bar Palco Principal,Fila,Esperou 35 minutos para comprar água e desistiu quando o show começou.,14/11/2026,20:25,20h-22h
+047,Davi S.,14/11/2026 às 21:10,2,Praça de Alimentação,Estoque,Barracas sem camarão e arroz de cuxá no horário do jantar.,14/11/2026,21:10,20h-22h
+048,Cecília A.,15/11/2026 às 20:55,1,Bar Central,Pagamento,Cartão e Pix não funcionavam durante o show principal.,15/11/2026,20:55,20h-22h
+049,Murilo F.,15/11/2026 às 17:50,5,Praça de Alimentação,Elogio,Compra sem fila e atendimento positivo na abertura.,15/11/2026,17:50,16h-18h

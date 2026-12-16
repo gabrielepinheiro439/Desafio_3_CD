@@ -1,0 +1,12 @@
+﻿local,faixa_horaria,relatos_problema,setor,faturamento,qtd_vendas,transacoes_recusadas,intervalos_com_estoque_zerado,caixas_abertos_media,registros,variacao_vs_faixa_anterior_pct
+Bar Central,18h-20h,4,Bar Central,9354.76,447.0,9,0,2.25,8,65.11974356801944
+Bar Central,20h-22h,3,Bar Central,17282.04,936.0,37,1,3.75,8,84.74060264507052
+Bar Central,22h-00h,5,Bar Central,11424.12,543.0,15,6,3.75,8,-33.89599838907906
+Bar Lagoa,18h-20h,2,Bar Lagoa,7702.49,420.0,2,0,3.625,8,101.43021522529354
+Bar Lagoa,20h-22h,4,Bar Lagoa,14775.85,812.0,30,2,3.75,8,91.83212182034642
+Bar Lagoa,22h-00h,1,Bar Lagoa,12746.16,697.0,18,0,4.0,8,-13.736536307555912
+Bar Palco Principal,18h-20h,1,Bar Palco Principal,10026.710000000001,441.0,9,0,3.75,8,78.11329804242018
+Bar Palco Principal,20h-22h,5,Bar Palco Principal,16727.56,826.0,51,1,3.5,8,66.82999707780517
+Bar Palco Principal,22h-00h,3,Bar Palco Principal,13379.39,582.0,43,4,4.0,8,-20.015889944498788
+Praça de Alimentação,20h-22h,10,Praça de Alimentação,27538.66,658.0,58,8,5.0,8,-18.532532069392126
+Praça de Alimentação,22h-00h,1,Praça de Alimentação,21764.69,506.0,12,8,6.0,8,-20.96677906622908
