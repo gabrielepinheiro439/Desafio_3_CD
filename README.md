@@ -30,7 +30,6 @@ O site apresenta quatro palcos, dez atrações e gastronomia maranhense. Para a 
 - Integrante 4 — João Vitor Costa Santos&nbsp;  
 - Integrante 5 — Itawan dos Santos Costa&nbsp;
 
-Substituir pelos nomes e trilhas reais dos integrantes.
 
 ## Ferramentas
 
